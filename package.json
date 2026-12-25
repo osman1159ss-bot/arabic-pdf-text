@@ -2,6 +2,7 @@
   "name": "arabic-pdf-text",
   "version": "1.0.0",
   "description": "Fix Arabic text that comes out of a PDF backwards",
+  "license": "MIT",
   "main": "pdftext.js",
   "bin": {
     "arabic-pdf-text": "pdftext.js"
