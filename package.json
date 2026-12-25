@@ -1,0 +1,19 @@
+{
+  "name": "arabic-pdf-text",
+  "version": "1.0.0",
+  "description": "Fix Arabic text that comes out of a PDF backwards",
+  "main": "pdftext.js",
+  "bin": {
+    "arabic-pdf-text": "pdftext.js"
+  },
+  "files": [
+    "pdftext.js"
+  ],
+  "scripts": {
+    "test": "node --test pdftext.test.js"
+  },
+  "homepage": "https://osman1159ss-bot.github.io/pdf/",
+  "engines": {
+    "node": ">=18"
+  }
+}
